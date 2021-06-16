@@ -7,7 +7,7 @@ Wav2Vec tools:
 
 2. Fairseq
 >* Advantage: support language model for decoding. YAML file for all hyperparameters. 
->* Disadvantage: requires large computation power (original study used 24 gpu...)
+>* Disadvantage: requires large computation power (original study used 24 gpu, and it shows OOM error when running on Google Colab)
 >* TODO: Upload custom scripts that wrote to preprocess the data structure.  
 
 3. SpeechBrain

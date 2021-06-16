@@ -4,6 +4,7 @@ Wav2Vec tools:
 >* Advantage: compatible with other huggingface layers
 >* Disadvantage: currently not supporting language model for decoding, will be updated someday. 
 >* Good resource to take a look at: [Fine-Tune Wav2Vec for English ASR with Huggingface Transformers](https://huggingface.co/blog/fine-tune-wav2vec2-english)
+>>* If you want to follow the provided resource with your custom dataset, take a look at the following notebook [Jupyter Notebook](https://github.com/clulab/tomcat-speech/blob/sjp/speech_recognition/speech_recognition_wiki/huggingface_example.ipynb)
 
 2. Fairseq
 >* Advantage: support language model for decoding. YAML file for all hyperparameters. 

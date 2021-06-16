@@ -6,7 +6,9 @@ Wav2Vec tools:
 >* Good resource to take a look at: [Fine-Tune Wav2Vec for English ASR with Huggingface Transformers](https://huggingface.co/blog/fine-tune-wav2vec2-english)
 
 2. Fairseq
-  * 
+>* Advantage: support language model for decoding. YAML file for all hyperparameters. 
+>* Disadvantage: requires large computation power (original study used 24 gpu...)
+>* TODO: Upload custom scripts that wrote to preprocess the data structure.  
 
 3. SpeechBrain
   * 

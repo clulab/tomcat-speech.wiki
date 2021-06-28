@@ -10,6 +10,8 @@ Wav2Vec tools:
 >* Advantage: support language model for decoding. YAML file for all hyperparameters. 
 >* Disadvantage: requires large computation power (original study used 24 gpu, and it shows OOM error when running on Google Colab)
 >* TODO: Upload custom scripts that wrote to preprocess the data structure.  
+>* Install flashlight:
+>** How to fix CANNOT FIND FFTW3LibraryDependency error?: [github issue](https://github.com/FFTW/fftw3/issues/130#issuecomment-774812027)
 
 3. SpeechBrain
   * 

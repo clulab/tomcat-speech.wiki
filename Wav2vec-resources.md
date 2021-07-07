@@ -15,4 +15,8 @@ Wav2Vec tools:
 >>* export MKLROOT path: [github issue](https://github.com/flashlight/flashlight/issues/470)
 
 3. SpeechBrain
-  * 
+>* Advantage: compatible with huggingface. Support language model. Good documentation
+>* Disadvantage: requires python >= 3.8. need to understand the structure of yaml files and custom functions. 
+>* TODO:
+>>* Wav2Vec2.0 with huggingface and fairseq using SpeechBrain [HERE](https://colab.research.google.com/drive/17Hu1pxqhfMisjkSgmM2CnZxfqDyn2hSY?usp=sharing)
+>>* Pretrain and finetune the model using huggingface [HERE](https://colab.research.google.com/drive/1LN7R3U3xneDgDRK2gC5MzGkLysCWxuC3?usp=sharing)
